@@ -57,9 +57,39 @@ input{min-width:0;border:1px solid #dfe2d8;border-radius:7px;padding:10px;font-s
   <nav class="tabs" id="tabs" aria-label="Categorias"></nav>
   <section class="summary">
     <const categories="summary-head"><span id="summaryTitle">Melhor Organização</span><span id="totalVotes">0 votos</span></div>
-    <div class="track"><div class="fill" id="overallFill"></div></div>
-    <div class="sub" style="margin-top:8px">Percentual calculado com base nos votos registrados nesta categoria.</div>
   </section>
+  const key="exposicao_escolar_resultados_v2";
+const nomes=[
+"Agatha Trindade Amador de Aviz",
+"Alissom Gabriel Muniz Garcia",
+"Ana Luiza Leal Miranda",
+"Arthur Gabriel Carneiro Pinto",
+"Artur Andre Castro Matos",
+"Clara Sophia Freire Cruz",
+"Davi Felipe Gomes de Souza",
+"Davi Henrique do Nascimento Monteiro",
+"Davi Wyller Correa Moraes",
+"Ericka Mariah Silva Lima Barbosa",
+"Evandro da Costa de Souza",
+"Fernando Serafim da Conceicao",
+"Henrique Sousa Trindade",
+"Iago Matheus Freitas de Assuncao",
+"Isadora Souza da Vera Cruz",
+"Jasmim Luiza Araujo Tavares",
+"Julia Resende",
+"Kayke Rafael Sousa da Silva",
+"Laryanne Grazielle Pereira da Silva Oliveira",
+"Lya Sofia Caldas Caldas",
+"Maria Alice Oliveira Balieiro",
+"Nicolas",
+"Olivia de la Caridad Torres Betancourt",
+"Patricio Caliel Teixeira Silva",
+"Rhyanna Keyla dos Reis Lopes",
+"Ricardo Ferreira de Oliveira",
+"Sandro Henrique Ribeiro de Carvalho",
+"Sophia Alice Costa da Conceicao"
+];
+let data=Object.fromEntries(categories.map(c=>[c,nomes.map((name,i)=>({id:String(i),name,info:"",votes:0}))]));
   <div class="section-title"><span>APURAÇÃO POR PARTICIPANTE</span><span class="sub" id="candidateCount"></span></div>
   <section class="cards" id="cards"></section>
   <details class="admin">
